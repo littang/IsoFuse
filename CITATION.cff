@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the IsoFuse preprint when using this software."
+title: "IsoFuse"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Hongjin
+preferred-citation:
+  type: article
+  title: "IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics"
+  authors:
+    - family-names: Li
+      given-names: Hongjin
+    - family-names: Chen
+      given-names: Zhenghang
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.12.13.773661

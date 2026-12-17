@@ -1,0 +1,218 @@
+[
+  {
+    "file": "composition_native.R",
+    "original_archive_sha256": "502303a96dbdc3d89ed57eedc6b91864672069b5093de79530ee6fa9cf4438ce",
+    "sanitized_copy_sha256": "44dde8bc1b0a7f0422ab892af3af9b75183c1d4569fad0e172891cbe4045e46a",
+    "path_redacted": true,
+    "release_copy_sha256": "44dde8bc1b0a7f0422ab892af3af9b75183c1d4569fad0e172891cbe4045e46a",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "develop.py",
+    "original_archive_sha256": "083945b3d3c58309a07c069b75e85d2ced0e05262cce9ff383b848172359b9d7",
+    "sanitized_copy_sha256": "083945b3d3c58309a07c069b75e85d2ced0e05262cce9ff383b848172359b9d7",
+    "path_redacted": false,
+    "release_copy_sha256": "8d8fd7753ab2ad81fbff30f08ee51f63c6da5456b18985cab35abb7e80fcf758",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "frozen/composition/model_definition.py",
+    "original_archive_sha256": "d357c61bd9e2f90ea473074d53c91f9a3a5264b13ba292708895f936a2ed8d98",
+    "sanitized_copy_sha256": "d357c61bd9e2f90ea473074d53c91f9a3a5264b13ba292708895f936a2ed8d98",
+    "path_redacted": false,
+    "release_copy_sha256": "d357c61bd9e2f90ea473074d53c91f9a3a5264b13ba292708895f936a2ed8d98",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "frozen/fusion/bands.py",
+    "original_archive_sha256": "9c099bbbbeb3290920822da3353de555edfaaca52263ded7ee0e2bae192d671b",
+    "sanitized_copy_sha256": "9c099bbbbeb3290920822da3353de555edfaaca52263ded7ee0e2bae192d671b",
+    "path_redacted": false,
+    "release_copy_sha256": "9c099bbbbeb3290920822da3353de555edfaaca52263ded7ee0e2bae192d671b",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "frozen/fusion/dual_metric.py",
+    "original_archive_sha256": "8340d9296791eefa4e9ca6297563e71f8b1643c5d35c2f2f11d1fba2c53a7d32",
+    "sanitized_copy_sha256": "a09c634df8743a912540ad77a3695ab73d372cdad8ac7b6080bc2cc1eb43a0e5",
+    "path_redacted": true,
+    "release_copy_sha256": "a09c634df8743a912540ad77a3695ab73d372cdad8ac7b6080bc2cc1eb43a0e5",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "frozen/fusion/independent_compare.py",
+    "original_archive_sha256": "533454f68cd0b37d8fa9b3113f8bf61672d4bb1c6aad7aa84b67a9a841be45d2",
+    "sanitized_copy_sha256": "fdc4dcda69fbc1a9571de77d6cc7f69d0711d4c0d4040ffbee10a0528c7fc2f7",
+    "path_redacted": true,
+    "release_copy_sha256": "fdc4dcda69fbc1a9571de77d6cc7f69d0711d4c0d4040ffbee10a0528c7fc2f7",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "frozen/fusion/latest_B_fair.py",
+    "original_archive_sha256": "d16b9c36799bc5d30df662ad0603d6c12ce6cc7e44df7d044d60b90de7e226e0",
+    "sanitized_copy_sha256": "31e52804648b365ac08ad86013e1e84db4779b6f4337c65e87524b28c1160a99",
+    "path_redacted": true,
+    "release_copy_sha256": "31e52804648b365ac08ad86013e1e84db4779b6f4337c65e87524b28c1160a99",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "frozen/fusion/refine.py",
+    "original_archive_sha256": "a3562b043dbec60ee1ca37f4e259c8602effabe0bf76b7faacd77e022b340490",
+    "sanitized_copy_sha256": "a3562b043dbec60ee1ca37f4e259c8602effabe0bf76b7faacd77e022b340490",
+    "path_redacted": false,
+    "release_copy_sha256": "a3562b043dbec60ee1ca37f4e259c8602effabe0bf76b7faacd77e022b340490",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "locked_replay.py",
+    "original_archive_sha256": "59bed0a6b808ed0ce0d6bc26560ba782a27d8aaa9b3724f2f94548788aae392a",
+    "sanitized_copy_sha256": "59bed0a6b808ed0ce0d6bc26560ba782a27d8aaa9b3724f2f94548788aae392a",
+    "path_redacted": false,
+    "release_copy_sha256": "be871cfb71828c6d3e9b6caa53bb048059659d6f15a8260e453880884c7ab469",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "native_code/audit_spacci.R",
+    "original_archive_sha256": "ceddfa0ddde286405e0846a46e7dc67ff7a02cab56aaba62e7d1febc66c259a1",
+    "sanitized_copy_sha256": "ceddfa0ddde286405e0846a46e7dc67ff7a02cab56aaba62e7d1febc66c259a1",
+    "path_redacted": false,
+    "release_copy_sha256": "ceddfa0ddde286405e0846a46e7dc67ff7a02cab56aaba62e7d1febc66c259a1",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "native_code/common.py",
+    "original_archive_sha256": "f3ac2f6338d531397b0cce80e1986d1a1d9fa86d99bf2191c07ce20326e0bb8f",
+    "sanitized_copy_sha256": "ace4cc38908ecdf2dd2f1f0e59d056594b491f3f73d1cae6c84c85592b94ef22",
+    "path_redacted": true,
+    "release_copy_sha256": "ace4cc38908ecdf2dd2f1f0e59d056594b491f3f73d1cae6c84c85592b94ef22",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "native_code/g1_commot_worker.py",
+    "original_archive_sha256": "f760e773fbea51c63c71e2a6c414404b5c0ee1dc21df8a4f5cbeeff48f9e3c5b",
+    "sanitized_copy_sha256": "f760e773fbea51c63c71e2a6c414404b5c0ee1dc21df8a4f5cbeeff48f9e3c5b",
+    "path_redacted": false,
+    "release_copy_sha256": "f760e773fbea51c63c71e2a6c414404b5c0ee1dc21df8a4f5cbeeff48f9e3c5b",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "native_code/g1_stlearn_worker.py",
+    "original_archive_sha256": "3527f51aa9d75ca2abb6f01adf9569a63aa2f7e444d6d2635246549771e26ae4",
+    "sanitized_copy_sha256": "0840d85265f5521b304a74854d8fdbd80fc74bd2ddb75228857152194c4b7f24",
+    "path_redacted": true,
+    "release_copy_sha256": "0840d85265f5521b304a74854d8fdbd80fc74bd2ddb75228857152194c4b7f24",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "native_code/spacci.R",
+    "original_archive_sha256": "684b0ebe1ab6a5bfe4a8f7cd8aa4ca3d10ad56fd4ffedce7f712646ddfcf04de",
+    "sanitized_copy_sha256": "684b0ebe1ab6a5bfe4a8f7cd8aa4ca3d10ad56fd4ffedce7f712646ddfcf04de",
+    "path_redacted": false,
+    "release_copy_sha256": "684b0ebe1ab6a5bfe4a8f7cd8aa4ca3d10ad56fd4ffedce7f712646ddfcf04de",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "native_code/transport.py",
+    "original_archive_sha256": "4d1664cd6b3d6307108bfc2348c34f4c25c268a1f47acbb111ca3d81273d8e7e",
+    "sanitized_copy_sha256": "4d1664cd6b3d6307108bfc2348c34f4c25c268a1f47acbb111ca3d81273d8e7e",
+    "path_redacted": false,
+    "release_copy_sha256": "c149c31ee481427b124f3d7ecfd832ab137e26ad06e892c54a6b1e53cdb292ba",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "native_validation.py",
+    "original_archive_sha256": "2c30290678d79c800e33b764430f472a0af54f5c5f92d3f8ca1198724f51cb31",
+    "sanitized_copy_sha256": "9361de575a8ae9cc14b0e9e78cf5492107cc8466a3954bd8eb4b5825ec4d190e",
+    "path_redacted": true,
+    "release_copy_sha256": "e3f1c73af8d2f7384b85e31ead565e28fca10789654e230e7826f8f1aebf2637",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "order_fusion.py",
+    "original_archive_sha256": "80370467c365b3c79d6369567eedfeaa75483c9058dc684eed3fc1e6e64590d1",
+    "sanitized_copy_sha256": "80370467c365b3c79d6369567eedfeaa75483c9058dc684eed3fc1e6e64590d1",
+    "path_redacted": false,
+    "release_copy_sha256": "48bb7ec86bd5f48fdf0de145cfa2bb4dcfe441c73a432b59c97fd047b87c0a80",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "prepare_unseen.py",
+    "original_archive_sha256": "0ab46f5bc30400efdd7464dc9bb54bece4dec2b9f8bd67c4b9d52f2f7b69828c",
+    "sanitized_copy_sha256": "9e48b3e9893f7ce7d6690849623db1e8b7da86e9aa9e2b333c87d88430a718ce",
+    "path_redacted": true,
+    "release_copy_sha256": "15a197b73b80f3f9f7d6466ffd1bc25453bfb94ad0c044123c5b93f03190dab9",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "provenance/commot_cluster_gpu_adapter_v1.py",
+    "original_archive_sha256": "18f79348671a8a224567fde1cdb735b1ec41a655464c747fbfa8879633b8723b",
+    "sanitized_copy_sha256": "a652742798a41b02cdfc7a03ad21ce2b7c4e73c5a9bea3d66e7dfc0734ab7b4d",
+    "path_redacted": true,
+    "release_copy_sha256": "a652742798a41b02cdfc7a03ad21ce2b7c4e73c5a9bea3d66e7dfc0734ab7b4d",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "provenance/formal_metric_definitions.py",
+    "original_archive_sha256": "190fde10b72925e5a38fd40eb2071c417c8974e8413c5a4bde33fef3b519f9b9",
+    "sanitized_copy_sha256": "190fde10b72925e5a38fd40eb2071c417c8974e8413c5a4bde33fef3b519f9b9",
+    "path_redacted": false,
+    "release_copy_sha256": "190fde10b72925e5a38fd40eb2071c417c8974e8413c5a4bde33fef3b519f9b9",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "provenance/original_B_scoring.py",
+    "original_archive_sha256": "d16b9c36799bc5d30df662ad0603d6c12ce6cc7e44df7d044d60b90de7e226e0",
+    "sanitized_copy_sha256": "31e52804648b365ac08ad86013e1e84db4779b6f4337c65e87524b28c1160a99",
+    "path_redacted": true,
+    "release_copy_sha256": "31e52804648b365ac08ad86013e1e84db4779b6f4337c65e87524b28c1160a99",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "provenance/original_fusion_data_access.py",
+    "original_archive_sha256": "1a9081bc3285a8aaf737867b1897f54c5bf753f7c830bce911fc33c526ffae08",
+    "sanitized_copy_sha256": "1a9081bc3285a8aaf737867b1897f54c5bf753f7c830bce911fc33c526ffae08",
+    "path_redacted": false,
+    "release_copy_sha256": "1a9081bc3285a8aaf737867b1897f54c5bf753f7c830bce911fc33c526ffae08",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "provenance/original_fusion_fit_scoring.py",
+    "original_archive_sha256": "533454f68cd0b37d8fa9b3113f8bf61672d4bb1c6aad7aa84b67a9a841be45d2",
+    "sanitized_copy_sha256": "fdc4dcda69fbc1a9571de77d6cc7f69d0711d4c0d4040ffbee10a0528c7fc2f7",
+    "path_redacted": true,
+    "release_copy_sha256": "fdc4dcda69fbc1a9571de77d6cc7f69d0711d4c0d4040ffbee10a0528c7fc2f7",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "run_unseen.sh",
+    "original_archive_sha256": "0a8051695524fc40a5ac29cf818b6d3f1b3f58a184e43825aa5d7946f5f23a19",
+    "sanitized_copy_sha256": "11243d0d137b3db4d27b76f25780165707e440dca1cbdf261463225c692e895c",
+    "path_redacted": true,
+    "release_copy_sha256": "11243d0d137b3db4d27b76f25780165707e440dca1cbdf261463225c692e895c",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "spacci_registry.R",
+    "original_archive_sha256": "d38e22dd911536b92d08dff4fe53d9719fb6c8c537228db9ca5cfc878207feda",
+    "sanitized_copy_sha256": "d38e22dd911536b92d08dff4fe53d9719fb6c8c537228db9ca5cfc878207feda",
+    "path_redacted": false,
+    "release_copy_sha256": "d38e22dd911536b92d08dff4fe53d9719fb6c8c537228db9ca5cfc878207feda",
+    "line_endings_normalized_to_LF": false
+  },
+  {
+    "file": "validate.py",
+    "original_archive_sha256": "4d99647433e9a9d87e47b006cbc8df05ce249a5e2b1b47cf3b9449e28bf3748d",
+    "sanitized_copy_sha256": "4d99647433e9a9d87e47b006cbc8df05ce249a5e2b1b47cf3b9449e28bf3748d",
+    "path_redacted": false,
+    "release_copy_sha256": "f646e8ffd0577cf3372935f6123bbbc61626aa7f4594b0bbec32c148ab22e408",
+    "line_endings_normalized_to_LF": true
+  },
+  {
+    "file": "verify.py",
+    "original_archive_sha256": "75a2bafea0150d5879d0a7ae4d26646d23c6d1f5fd0aa71ff4b77204b38772ee",
+    "sanitized_copy_sha256": "75a2bafea0150d5879d0a7ae4d26646d23c6d1f5fd0aa71ff4b77204b38772ee",
+    "path_redacted": false,
+    "release_copy_sha256": "7a7922932e0e6384416a417f6032d17360bea845b087223b8e8dbcf3ed92ea57",
+    "line_endings_normalized_to_LF": true
+  }
+]

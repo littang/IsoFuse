@@ -1,0 +1,5 @@
+# Historical research source
+
+These author-written Python, R and shell scripts are preserved to show the development, native-tool calls, selection and training/evaluation logic in the archived workflow. They retain the historical relative directory assumptions. Internal server prefixes were replaced in 12 files; this is path redaction, not a portable launcher. Use the supported `src/isofuse` package for frozen numerical inference.
+
+These scripts require additional original input data, reference construction, native package installations and legacy directory layout. No data, third-party libraries, RDS database objects or executable checkpoint files are included in this code-only release. They must not be interpreted as a one-command raw-GEO reproduction pipeline. Original, prior redacted-snapshot and release-copy hashes are listed in `SOURCE_SHA256.json`; release copies use LF line endings. portable numerical functions and the packaged parameters are covered by the validation described in `docs/REPRODUCIBILITY.md`.

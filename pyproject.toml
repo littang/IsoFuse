@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isofuse"
+version = "0.1.0"
+description = "Order-preserving score recalibration and frozen IsoFuse inference"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = {file = "LICENSE"}
+authors = [{name = "Hongjin Li"}]
+dependencies = ["numpy==1.26.4", "scipy==1.14.1", "pandas==2.2.3", "scikit-learn==1.5.2", "torch==2.5.1"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[project.scripts]
+isofuse = "isofuse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+isofuse = ["assets/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
